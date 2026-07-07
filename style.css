@@ -1,0 +1,295 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#e0f7fa,#f1f8e9);
+    color:#2b2b2b;
+    line-height:1.6;
+}
+
+/* =========================
+   GLOBAL CONTAINER SYSTEM
+========================= */
+
+.section{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:40px 20px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+}
+
+/* =========================
+   NAVBAR (FIXED ALIGNMENT)
+========================= */
+
+nav{
+    background: linear-gradient(90deg,#00c853,#009688);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.2);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h2{
+    color:white;
+    font-size:24px;
+    letter-spacing:1px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    padding:8px 14px;
+    border-radius:25px;
+    transition:0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    background:white;
+    color:#009688;
+    transform:translateY(-2px);
+}
+
+/* =========================
+   HERO (CENTER FIXED)
+========================= */
+
+.hero{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+    background:white;
+    padding:80px 30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.hero h1{
+    font-size:42px;
+    color:#009688;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+}
+
+/* =========================
+   BUTTON (CENTER FIX)
+========================= */
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:linear-gradient(90deg,#00c853,#009688);
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:16px;
+    transition:0.3s ease;
+}
+
+.btn:hover{
+    transform:scale(1.07);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   GRID CARDS (PROPER ALIGNMENT)
+========================= */
+
+.cards{
+    width:90%;
+    max-width:1100px;
+    margin:20px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.02);
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card h3{
+    color:#009688;
+    margin-bottom:10px;
+}
+
+/* =========================
+   FORM (CENTER ALIGNMENT FIX)
+========================= */
+
+form{
+    width:90%;
+    max-width:500px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+form input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+form input:focus{
+    outline:none;
+    border-color:#00c853;
+    box-shadow:0 0 8px rgba(0,200,83,0.3);
+}
+
+form button{
+    width:100%;
+    padding:12px;
+    background:linear-gradient(90deg,#00c853,#009688);
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    transform:scale(1.03);
+}
+
+/* =========================
+   TABLE (CENTER FIXED)
+========================= */
+
+table{
+    width:90%;
+    max-width:900px;
+    margin:20px auto;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+table th{
+    background:#009688;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:12px;
+    text-align:center;
+}
+
+table tr:hover{
+    background:#e0f2f1;
+}
+
+/* =========================
+   CHATBOT (CENTER FIXED)
+========================= */
+
+.chat-box{
+    width:90%;
+    max-width:550px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 25px rgba(0,0,0,0.15);
+}
+
+#chatArea{
+    height:300px;
+    overflow-y:auto;
+    border:1px solid #ddd;
+    padding:10px;
+    border-radius:10px;
+    background:#fafafa;
+    margin-bottom:10px;
+}
+
+.user{
+    color:#1565c0;
+    margin:5px 0;
+}
+
+.bot{
+    color:#2e7d32;
+    margin:5px 0;
+}
+
+/* =========================
+   FOOTER (CLEAN)
+========================= */
+
+footer{
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+    background:linear-gradient(90deg,#009688,#00c853);
+    color:white;
+    font-weight:500;
+}
+
+/* =========================
+   RESPONSIVE FIX
+========================= */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    padding:15px;
+}
+
+.hero h1{
+    font-size:30px;
+}
+
+}
